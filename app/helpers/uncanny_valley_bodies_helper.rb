@@ -1,0 +1,2 @@
+module UncannyValleyBodiesHelper
+end

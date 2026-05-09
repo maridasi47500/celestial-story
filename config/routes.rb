@@ -1,4 +1,6 @@
 Rails.application.routes.draw do
+  resources :uncanny_valley_roles
+  resources :uncanny_valley_bodies
   resources :countries
   devise_for :users, controllers: {
     registrations: 'users/registrations',

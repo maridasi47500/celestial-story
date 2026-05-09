@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_12_25_011217) do
+ActiveRecord::Schema[8.0].define(version: 2026_05_09_005136) do
   create_table "apis", force: :cascade do |t|
     t.string "name"
     t.string "link"
@@ -73,6 +73,22 @@ ActiveRecord::Schema[8.0].define(version: 2025_12_25_011217) do
   create_table "storypeople", force: :cascade do |t|
     t.string "name"
     t.integer "user_id"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "uncanny_valley_bodies", force: :cascade do |t|
+    t.text "corps_simule"
+    t.text "rate"
+    t.text "revendication"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "uncanny_valley_roles", force: :cascade do |t|
+    t.text "role_sur_scene"
+    t.text "action_physique"
+    t.text "intention_utilisateur"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end

@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @uncanny_valley_role %>
+
+<div>
+  <%= link_to "Edit this uncanny valley role", edit_uncanny_valley_role_path(@uncanny_valley_role) %> |
+  <%= link_to "Back to uncanny valley roles", uncanny_valley_roles_path %>
+
+  <%= button_to "Destroy this uncanny valley role", @uncanny_valley_role, method: :delete %>
+</div>

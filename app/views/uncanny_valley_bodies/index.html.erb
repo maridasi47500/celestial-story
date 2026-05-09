@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Uncanny valley bodies" %>
+
+<h1>Uncanny valley bodies</h1>
+
+<div id="uncanny_valley_bodies">
+  <% @uncanny_valley_bodies.each do |uncanny_valley_body| %>
+    <%= render uncanny_valley_body %>
+    <p>
+      <%= link_to "Show this uncanny valley body", uncanny_valley_body %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New uncanny valley body", new_uncanny_valley_body_path %>

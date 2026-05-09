@@ -1,0 +1,2 @@
+class UncannyValleyRole < ApplicationRecord
+end

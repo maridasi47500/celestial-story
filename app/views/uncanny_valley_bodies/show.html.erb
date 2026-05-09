@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @uncanny_valley_body %>
+
+<div>
+  <%= link_to "Edit this uncanny valley body", edit_uncanny_valley_body_path(@uncanny_valley_body) %> |
+  <%= link_to "Back to uncanny valley bodies", uncanny_valley_bodies_path %>
+
+  <%= button_to "Destroy this uncanny valley body", @uncanny_valley_body, method: :delete %>
+</div>

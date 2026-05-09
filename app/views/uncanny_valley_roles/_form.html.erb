@@ -1,0 +1,59 @@
+<%= form_with(model: uncanny_valley_role) do |form| %>
+  <% if uncanny_valley_role.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(uncanny_valley_role.errors.count, "error") %> prohibited this uncanny_valley_role from being saved:</h2>
+
+      <ul>
+        <% uncanny_valley_role.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :role_sur_scene, "Rôle tu es X sur scène", style: "display: block" %>
+    <%= form.textarea :role_sur_scene %>
+  </div>
+
+  <div>
+    <%= form.label :action_physique,"Action physique lève toi, joue, approche",  style: "display: block" %>
+    <%= form.textarea :action_physique %>
+  </div>
+
+  <div>
+    <%= form.label :intention_utilisateur, "intention sur l'utilisateur fais moi peur fais moi sentir", style: "display: block" %>
+    <%= form.textarea :intention_utilisateur %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>
+<p>L'ingrédient manquant : L'IMPUISSANCE / LA PERTE DE CONTRÔLE
+Tu as :
+
+    ✅ Le corps simulé ("je")
+    ✅ Le râté technique (oeil, doigts)
+    ✅ La revendication de la douleur
+
+Mais il te manque :
+1. L'IMPRÉVISIBILITÉ RÉELLE
+Pas juste des ratés simulés, mais quelque chose qui échappe VRAIMENT au contrôle. Un moment où même toi, créateur, tu ne sais pas ce qui va se passer.
+2. LA VULNÉRABILITÉ SANS FILET
+La différence entre "dire qu'on a mal" et montrer qu'on ne peut pas s'empêcher d'avoir mal. C'est la différence entre performer la vulnérabilité et ÊTRE vulnérable 
+www.facebook.com
+.
+3. LE RISQUE DE L'ÉCHEC TOTAL
+Un élément où la performance pourrait VRAIMENT s'effondrer, pas juste sembler s'effondrer.
+Questions pour toi :
+
+    Où est-ce que Nova (ou toi) perd vraiment le contrôle ?
+    Quel est le moment où même toi tu ne peux pas corriger ?
+    Où est l'imperfection qui fait mal à voir parce qu'elle est vraie, pas esthétique 
+    medium.com
+     ?
+
+L'art parfait est une boîte fermée. L'imperfection vraie est une porte ouverte 
+news.artnet.com
+.</p>

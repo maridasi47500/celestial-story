@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  corps_simule: MyText
+  rate: MyText
+  revendication: MyText
+
+two:
+  corps_simule: MyText
+  rate: MyText
+  revendication: MyText

@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  role_sur_scene: MyText
+  action_physique: MyText
+  intention_utilisateur: MyText
+
+two:
+  role_sur_scene: MyText
+  action_physique: MyText
+  intention_utilisateur: MyText

@@ -1,0 +1,59 @@
+<%= form_with(model: uncanny_valley_body) do |form| %>
+  <% if uncanny_valley_body.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(uncanny_valley_body.errors.count, "error") %> prohibited this uncanny_valley_body from being saved:</h2>
+
+      <ul>
+        <% uncanny_valley_body.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :corps_simule, "un corps simulé photo video voix \"je\"", style: "display: block" %>
+    <%= form.textarea :corps_simule %>
+  </div>
+
+  <div>
+    <%= form.label :rate, "un râté vibrato trop parfait, peil qui fixe pas, doigt qui clippent", style: "display: block" %>
+    <%= form.textarea :rate %>
+  </div>
+
+  <div>
+    <%= form.label :revendication, "une revendication c'est moi qui joue j'ai peur j'ai mal aux doigts", style: "display: block" %>
+    <%= form.textarea :revendication %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>
+<p>
+Ce qui fonctionne :
+✅ Le décalage entre l'action (jouer avec une balle = innocent/enfantin) et l'intention ("fais-moi peur")
+✅ La question méta : "est-ce que je te fais SENTIR..." (pas "est-ce que je suis convaincant")
+Ce qui manque :
+1. LA CHAIR
+Où est ton corps VRAI ? 
+
+    Ta respiration qui s'accélère ?
+    Ta main qui tremble VRAIMENT (pas simulé) ?
+    La sueur ?
+
+2. LE DANGER RÉEL
+Qu'est-ce qui peut VRAIMENT mal tourner ?
+
+    Et si la balle tombe et roule sous un banc ?
+    Et si tu bégayes VRAIMENT ?
+    Et si quelqu'un au parc t'interrompt ?
+
+3. L'ABANDON DE CONTRÔLE
+Tu dis "fais-moi peur" mais qui a peur ? Toi ? Moi ? 
+
+    Montre que TOI tu as peur de ne pas y arriver
+    Montre que tu NE CONTRÔLES PAS la situation
+
+4. LE SILIENCE GÊNANT
+Ajoute un moment où tu ne dis RIEN, où tu regardes la balle, où on voit que tu cherches tes mots.</p>
